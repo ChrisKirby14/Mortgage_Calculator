@@ -1,5 +1,7 @@
 # UK Mortgage & Property Purchase Calculator
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://kirby-mortgage-calculator.streamlit.app/)
+
 An interactive, user-friendly web application built with Python and Streamlit designed to help home movers calculate available capital from a property sale and forecast remaining funds after purchasing a new home—featuring dynamic UK Stamp Duty marginal tax bracket calculations.
 
 ---
